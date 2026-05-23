@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Music Player</string>
+    <string name="music_library">Music Library</string>
+    <string name="favourites_btn">Favourites</string>
+    <string name="playlist_btn">Playlist</string>
+    <string name="music_songs">Music</string>
+    <string name="song_title">Song Title</string>
+    <string name="back_btn">Back</string>
+    <string name="back_button">Back Button</string>
+    <string name="play_btn">Play Button</string>
+    <string name="pause_btn">Pause Button</string>
+    <string name="stop_btn">Stop Button</string>
+    <string name="shuffle_btn">Shuffle Button</string>
+    <string name="repeat_btn">Repeat Button</string>
+    <string name="share_btn">Share Button</string>
+    <string name="previous_song">Previous Button</string>
+    <string name="next_song">Next Button</string>
+
+</resources>
